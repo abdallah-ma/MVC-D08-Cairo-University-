@@ -1,0 +1,27 @@
+﻿@using D08.ViewModel
+@model LoginViewModel
+
+<h1>Login</h1>
+
+
+<form asp-action="Login">
+
+    <div>
+        <label class="form-label">Email</label>
+        <input class="form-control" asp-for="Email" />
+    </div>
+
+    <div>
+        <label class="form-label">Password</label>
+        <input class="form-control" asp-for="Password" />
+    </div>
+
+    <div>
+        <input type="checkbox" asp-for="RememberMe"/>
+        <label> Remember me</label>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Log in</button>
+
+
+</form>

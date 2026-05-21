@@ -1,0 +1,20 @@
+﻿@using D08.Repositories.Interfaces
+@inject ICourseRepository Repository
+
+@model D08.ViewModel.AssignCourseToTraineeViewModel
+
+@{
+    var Courses = new SelectList(Repository.GetAllCourses(), "Id", "Topic");
+    var trainees = new SelectList((List<Trainee>)ViewBag.Trainees, "Id", "Name");
+}
+
+<form asp-action="AssignCourseToTrainee" asp-controller="Trainee">
+
+    <label>Trainee</label>
+    @Html.DropDownList("traineeId", trainees)
+
+    <label>Course</label>
+    @Html.DropDownList("courseId", Courses)
+
+    <button value="submit" type="submit">Submit</button>
+</form>

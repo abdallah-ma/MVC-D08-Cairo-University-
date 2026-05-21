@@ -1,0 +1,43 @@
+﻿@using D08.ViewModel
+@model SignupViewModel
+
+<h1>Sign up</h1>
+
+
+<form asp-action="Signup">
+
+    <div>
+        <label class="form-label">Email</label>
+        <input class="form-control" asp-for="Email" />
+    </div>
+
+    <div>
+        <label class="form-label">Password</label>
+        <input class="form-control"  asp-for="Password"/>
+    </div>
+
+    <div>
+        <label class="form-label">FirstName</label>
+        <input class="form-control" asp-for="FirstName" />
+    </div>
+
+    
+    <div>
+        <label class="form-label">LastName</label>
+        <input class="form-control" asp-for="LastName" />
+    </div>
+
+    <div>
+        <label class="form-label">Nationality</label>
+        <input class="form-control" asp-for="Nationality" />
+    </div>
+
+    <div>
+        <label class="form-label">Education Level</label>
+        <input class="form-control" asp-for="EducationLevel" />
+    </div>
+
+    <button type="submit" value="Sign up" class="btn btn-primary"></button>
+
+
+</form>

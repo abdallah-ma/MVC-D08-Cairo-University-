@@ -1,0 +1,45 @@
+﻿@model D08_Commerce.Models.Product
+
+<div class="card shadow-sm h-100" style="width: 18rem;">
+
+    <!-- Product Image -->
+    <img src="~/Images/@Model.Image"
+         class="card-img-top"
+         style="height: 200px; object-fit: cover;" />
+
+    <!-- Card Body -->
+    <div class="card-body d-flex flex-column">
+
+        <!-- Product Name -->
+        <h5 class="card-title text-primary">@Model.Name</h5>
+
+        <!-- Product Info -->
+        <p class="card-text mb-1">
+            <strong>ID:</strong> @Model.Id
+        </p>
+
+        <p class="card-text mb-1">
+            <strong>Price:</strong>
+            <span class="text-success fw-bold">@Model.Price</span>
+        </p>
+
+        <p class="card-text mb-3">
+            <strong>Customer ID:</strong> @Model.CustId
+        </p>
+
+        <!-- Button (optional) -->
+        <a asp-action="Details" asp-controller="Product" asp-route-id="@Model.Id" class="btn btn-outline-primary mt-auto">
+            View Details
+        </a>
+
+        <a asp-action="Edit" asp-controller="Product" asp-route-id="@Model.Id" class="btn btn-outline-warning">Edit</a>
+
+        <a asp-action="DeleteView" asp-controller="Product" asp-route-id="@Model.Id" class="btn btn-outline-danger">
+            Delete
+        </a>
+
+
+
+    </div>
+
+</div>

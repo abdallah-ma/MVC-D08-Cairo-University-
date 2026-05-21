@@ -1,0 +1,10 @@
+[
+  {
+    "inputFiles": [
+      "wwwroot/css/edit.css",
+      "wwwroot/css/getAll.css"
+    ],
+    "outputFileName": "wwwroot/css/min/myBundle.css",
+    "minify": {"enabled": true}
+  }
+]

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="D08-Commerce/D08-Commerce.csproj" />
+  <Project Path="D08/D08.csproj" />
+</Solution>
